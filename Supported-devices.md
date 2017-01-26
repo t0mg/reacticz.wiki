@@ -2,6 +2,8 @@ This page lists the Domoticz device types that are currently supported by Reacti
 
 ## Controls
 
+This section lists the interactive widgets that Reacticz can display.
+
 ### Blind
 
 ### Blind inverted
@@ -25,6 +27,8 @@ Stateless, acts like a push button, triggers the scene.
 ### Thermostat
 
 ## Sensors & virtual devices
+
+This section lists the non-interactive widgets, such as sensors and other custom information.
 
 ### Alert
 
