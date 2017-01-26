@@ -1,5 +1,3 @@
-# Supported devices
-
 This page lists the Domoticz device types that are currently supported by Reacticz. When a device is not supported yet, a special widget will be displayed with some debug information.
 
 ## Controls
