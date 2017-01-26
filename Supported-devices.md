@@ -33,6 +33,7 @@ Both buttons and select-type layouts are supported. The 'hide off' option from D
 Stateless, acts like a push button. Clicking on it triggers the scene.
 
 ### Thermostat
+![thermostat](https://cloud.githubusercontent.com/assets/11230573/22352286/c78de244-e41b-11e6-82da-da51f23e2913.png)
 
 ## Sensors & virtual devices
 
@@ -41,8 +42,10 @@ This section lists the non-interactive widgets, such as sensors and other custom
 ### Alert
 
 ### Energy
+![energy](https://cloud.githubusercontent.com/assets/11230573/22352289/ca108422-e41b-11e6-8ab1-41d838cc2639.png)
 
 ### Percent
+![percent](https://cloud.githubusercontent.com/assets/11230573/22352023/ba3b35fc-e41a-11e6-975c-edbc379bdf60.png)
 
 ### Text
 
