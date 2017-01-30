@@ -51,6 +51,8 @@ This section lists the non-interactive widgets, such as sensors and other custom
 ![alert](https://cloud.githubusercontent.com/assets/1903597/22441076/282ce22c-e736-11e6-8d5d-073ddf319289.png)
 
 ### Contact
+![closed](https://cloud.githubusercontent.com/assets/11230573/22409277/af1bd41e-e687-11e6-864a-875974144bb1.png)
+![open](https://cloud.githubusercontent.com/assets/11230573/22409279/b1578ac0-e687-11e6-994a-156418f08fd0.png)
 
 ### Energy
 ![energy](https://cloud.githubusercontent.com/assets/11230573/22352289/ca108422-e41b-11e6-8ab1-41d838cc2639.png)
