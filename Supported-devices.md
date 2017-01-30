@@ -5,8 +5,10 @@ This page lists the Domoticz device types that are currently supported by Reacti
 This section lists the interactive widgets that Reacticz can display.
 
 ### Blind
+![blinds](https://cloud.githubusercontent.com/assets/1903597/22441167/a04e2c20-e736-11e6-9109-99ce9efd1428.png)
 
 ### Blind inverted
+Same look as above.
 
 ### Dimmer
 ![dimmer](https://cloud.githubusercontent.com/assets/1903597/21552962/8a9941d4-ce05-11e6-92d5-65ca7f9d1df1.gif)
@@ -28,6 +30,8 @@ Simple On/Off switch only at the moment. Supports Sonos devices.
 ![rgbw](https://cloud.githubusercontent.com/assets/1903597/21552958/8699516e-ce05-11e6-8659-10839f1f6e8e.gif)
 
 ### Selector
+![selector1](https://cloud.githubusercontent.com/assets/1903597/22441172/a3da989c-e736-11e6-9a02-ce02a8c92c4c.png)
+![selector2](https://cloud.githubusercontent.com/assets/1903597/22441175/a6527806-e736-11e6-9097-149a2ffccef0.png)
 Both buttons and select-type layouts are supported. The 'hide off' option from Domoticz is also respected.
 
 ### Scene
@@ -43,6 +47,7 @@ Stateless, acts like a push button. Clicking on it triggers the scene.
 This section lists the non-interactive widgets, such as sensors and other custom information.
 
 ### Alert
+![alert](https://cloud.githubusercontent.com/assets/1903597/22441076/282ce22c-e736-11e6-8d5d-073ddf319289.png)
 
 ### Contact
 
