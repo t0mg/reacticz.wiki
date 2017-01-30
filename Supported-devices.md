@@ -18,6 +18,9 @@ Hue lights and other dimmer-type devices are supported.
 
 Behaves like an On/Off switch, with an extra 'mixed' state when the controlled devices are not all on or off.
 
+### MediaPlayer
+Simple On/Off switch only at the moment. Supports Sonos devices.
+
 ### On/Off Switch
 ![switch](https://cloud.githubusercontent.com/assets/1903597/21552964/8e6b1710-ce05-11e6-8ed0-cc42b2665cca.gif)
 
@@ -40,6 +43,8 @@ Stateless, acts like a push button. Clicking on it triggers the scene.
 This section lists the non-interactive widgets, such as sensors and other custom information.
 
 ### Alert
+
+### Contact
 
 ### Energy
 ![energy](https://cloud.githubusercontent.com/assets/11230573/22352289/ca108422-e41b-11e6-8ab1-41d838cc2639.png)
