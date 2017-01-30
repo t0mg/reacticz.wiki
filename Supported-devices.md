@@ -22,6 +22,7 @@ Behaves like an On/Off switch, with an extra 'mixed' state when the controlled d
 
 ### MediaPlayer
 Simple On/Off switch only at the moment. Supports Sonos devices.
+![mediaplayer](https://cloud.githubusercontent.com/assets/11230573/22400757/2a8bc4b2-e5be-11e6-9546-7580fef4257a.png)
 
 ### On/Off Switch
 ![switch](https://cloud.githubusercontent.com/assets/1903597/21552964/8e6b1710-ce05-11e6-8ed0-cc42b2665cca.gif)
