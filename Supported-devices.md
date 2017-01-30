@@ -32,6 +32,7 @@ Simple On/Off switch only at the moment. Supports Sonos devices.
 ### Selector
 ![selector1](https://cloud.githubusercontent.com/assets/1903597/22441172/a3da989c-e736-11e6-9a02-ce02a8c92c4c.png)
 ![selector2](https://cloud.githubusercontent.com/assets/1903597/22441175/a6527806-e736-11e6-9097-149a2ffccef0.png)
+
 Both buttons and select-type layouts are supported. The 'hide off' option from Domoticz is also respected.
 
 ### Scene
