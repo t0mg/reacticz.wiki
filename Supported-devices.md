@@ -67,3 +67,8 @@ This section lists the non-interactive widgets, such as sensors and other custom
 ![weather](https://cloud.githubusercontent.com/assets/1903597/21553236/94acbbf4-ce07-11e6-9b05-058c7365c22e.png)
 
 Temp, Temp + Humidity and Temp + Humidity + Baro device type are all supported.
+
+### Wind
+![wind](https://cloud.githubusercontent.com/assets/1903597/22501170/e2249062-e867-11e6-8c02-68e66412a7c3.png)
+
+Bearing is indicated by the angle of the arrow.
