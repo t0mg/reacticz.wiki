@@ -66,6 +66,10 @@ P1 smart meter is supported (displays PROD and CONS only).
 ### Percent
 ![percent](https://cloud.githubusercontent.com/assets/11230573/22352023/ba3b35fc-e41a-11e6-975c-edbc379bdf60.png)
 
+### Rain gauge
+![rain gauge](https://cloud.githubusercontent.com/assets/11230573/22572929/ce05b0ee-e9a6-11e6-8d0c-578bc8b15aa2.png)
+![rain gauge 2](https://cloud.githubusercontent.com/assets/11230573/22572932/d096e742-e9a6-11e6-88e7-a247a626b12e.png)
+
 ### Text
 
 ### Weather (Temp/Humidity/Baro)
