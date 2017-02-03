@@ -57,6 +57,10 @@ This section lists the non-interactive widgets, such as sensors and other custom
 
 ### Energy
 ![energy](https://cloud.githubusercontent.com/assets/11230573/22352289/ca108422-e41b-11e6-8ab1-41d838cc2639.png)
+P1 smart meter is supported (displays PROD and CONS only).
+
+### Gas
+![gas](https://cloud.githubusercontent.com/assets/1903597/22573994/481db07a-e9ac-11e6-9af3-8427a52a46a2.png)
 
 ### Percent
 ![percent](https://cloud.githubusercontent.com/assets/11230573/22352023/ba3b35fc-e41a-11e6-975c-edbc379bdf60.png)
