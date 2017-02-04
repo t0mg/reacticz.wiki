@@ -70,7 +70,13 @@ P1 smart meter is supported (displays PROD and CONS only).
 ![rain gauge](https://cloud.githubusercontent.com/assets/11230573/22572929/ce05b0ee-e9a6-11e6-8d0c-578bc8b15aa2.png)
 ![rain gauge 2](https://cloud.githubusercontent.com/assets/11230573/22572932/d096e742-e9a6-11e6-88e7-a247a626b12e.png)
 
+### RFXMeter
+![meter](https://cloud.githubusercontent.com/assets/1903597/22620105/688b19de-eb04-11e6-83df-969ffff616d9.png)
+
+Icon might change depending on the unit type (eg. Gas).
+
 ### Text
+Virtual Text devices are supported and currently show up as a simple text box.
 
 ### Weather (Temp/Humidity/Baro)
 ![weather](https://cloud.githubusercontent.com/assets/1903597/21553236/94acbbf4-ce07-11e6-9b05-058c7365c22e.png)
