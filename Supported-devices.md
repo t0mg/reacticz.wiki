@@ -4,86 +4,33 @@ This page lists the Domoticz device types that are currently supported by Reacti
 
 This section lists the interactive widgets that Reacticz can display.
 
-### Blind
-![blinds](https://cloud.githubusercontent.com/assets/1903597/22441167/a04e2c20-e736-11e6-9109-99ce9efd1428.png)
-
-### Blind inverted
-Same look as above.
-
-### Dimmer
-![dimmer](https://cloud.githubusercontent.com/assets/1903597/21552962/8a9941d4-ce05-11e6-92d5-65ca7f9d1df1.gif)
-
-Hue lights and other dimmer-type devices are supported.
-
-### Group
-![group](https://cloud.githubusercontent.com/assets/1903597/21552972/93fd8c6c-ce05-11e6-845d-2b53c8f54f02.gif)
-
-Behaves like an On/Off switch, with an extra 'mixed' state when the controlled devices are not all on or off.
-
-### MediaPlayer
-Simple On/Off switch only at the moment. Supports Sonos and Squeezebox devices.
-![mediaplayer](https://cloud.githubusercontent.com/assets/11230573/22400757/2a8bc4b2-e5be-11e6-9546-7580fef4257a.png)
-
-### On/Off Switch
-![switch](https://cloud.githubusercontent.com/assets/1903597/21552964/8e6b1710-ce05-11e6-8ed0-cc42b2665cca.gif)
-
-### RGBW
-![rgbw](https://cloud.githubusercontent.com/assets/1903597/21552958/8699516e-ce05-11e6-8659-10839f1f6e8e.gif)
-
-### Selector
-![selector1](https://cloud.githubusercontent.com/assets/1903597/22441172/a3da989c-e736-11e6-9a02-ce02a8c92c4c.png)
-![selector2](https://cloud.githubusercontent.com/assets/1903597/22441175/a6527806-e736-11e6-9097-149a2ffccef0.png)
-
-Both buttons and select-type layouts are supported. The 'hide off' option from Domoticz is also respected.
-
-### Scene
-![scene](https://cloud.githubusercontent.com/assets/1903597/21553174/3c9381fa-ce07-11e6-8c7b-e1a80b1073fe.png)
-
-Stateless, acts like a push button. Clicking on it triggers the scene.
-
-### Thermostat
-![thermostat](https://cloud.githubusercontent.com/assets/11230573/22352286/c78de244-e41b-11e6-82da-da51f23e2913.png)
+Type | Comment | Screenshot
+---- | ------- | ----------
+Blind |  | ![blinds](https://cloud.githubusercontent.com/assets/1903597/22441167/a04e2c20-e736-11e6-9109-99ce9efd1428.png)
+Blind inverted | Same look as above. |  
+Dimmer | Hue lights and other dimmer-type devices are supported. | ![dimmer](https://cloud.githubusercontent.com/assets/1903597/21552962/8a9941d4-ce05-11e6-92d5-65ca7f9d1df1.gif)
+Group | Behaves like an On/Off switch, with an extra 'mixed' state when the controlled devices are not all on or off. | ![group](https://cloud.githubusercontent.com/assets/1903597/21552972/93fd8c6c-ce05-11e6-845d-2b53c8f54f02.gif)
+MediaPlayer | Simple On/Off switch only at the moment. Supports Sonos and Squeezebox devices. | ![mediaplayer](https://cloud.githubusercontent.com/assets/11230573/22400757/2a8bc4b2-e5be-11e6-9546-7580fef4257a.png)
+On/Off Switch |  | ![switch](https://cloud.githubusercontent.com/assets/1903597/21552964/8e6b1710-ce05-11e6-8ed0-cc42b2665cca.gif)
+RGBW | Uses the system's native color picker, experience is not great on iOS at the moment for that reason. | ![rgbw](https://cloud.githubusercontent.com/assets/1903597/21552958/8699516e-ce05-11e6-8659-10839f1f6e8e.gif)
+Selector | Both buttons and select-type layouts are supported. The 'hide off' option from Domoticz is also respected. | ![selector1](https://cloud.githubusercontent.com/assets/1903597/22441172/a3da989c-e736-11e6-9a02-ce02a8c92c4c.png) ![selector2](https://cloud.githubusercontent.com/assets/1903597/22441175/a6527806-e736-11e6-9097-149a2ffccef0.png)
+Scene | Stateless, acts like a push button. Clicking on it triggers the scene. | ![scene](https://cloud.githubusercontent.com/assets/1903597/21553174/3c9381fa-ce07-11e6-8c7b-e1a80b1073fe.png)
+Thermostat | Value blinks while modified, and stops blinking after it has been updated. | ![thermostat](https://cloud.githubusercontent.com/assets/11230573/22352286/c78de244-e41b-11e6-82da-da51f23e2913.png)
 
 ## Sensors & virtual devices
 
 This section lists the non-interactive widgets, such as sensors and other custom information.
 
-### Alert
-![alert](https://cloud.githubusercontent.com/assets/1903597/22441076/282ce22c-e736-11e6-8d5d-073ddf319289.png)
-
-### Contact
-![closed](https://cloud.githubusercontent.com/assets/11230573/22409277/af1bd41e-e687-11e6-864a-875974144bb1.png)
-![open](https://cloud.githubusercontent.com/assets/11230573/22409279/b1578ac0-e687-11e6-994a-156418f08fd0.png)
-
-### Energy
-![energy](https://cloud.githubusercontent.com/assets/11230573/22352289/ca108422-e41b-11e6-8ab1-41d838cc2639.png)
-
-P1 smart meter is supported (displays PROD and CONS only).
-
-### Gas
-![gas](https://cloud.githubusercontent.com/assets/1903597/22573994/481db07a-e9ac-11e6-9af3-8427a52a46a2.png)
-
-### Percent
-![percent](https://cloud.githubusercontent.com/assets/11230573/22352023/ba3b35fc-e41a-11e6-975c-edbc379bdf60.png)
-
-### Rain gauge
-![rain gauge](https://cloud.githubusercontent.com/assets/11230573/22572929/ce05b0ee-e9a6-11e6-8d0c-578bc8b15aa2.png)
-![rain gauge 2](https://cloud.githubusercontent.com/assets/11230573/22572932/d096e742-e9a6-11e6-88e7-a247a626b12e.png)
-
-### RFXMeter
-![meter](https://cloud.githubusercontent.com/assets/1903597/22620105/688b19de-eb04-11e6-83df-969ffff616d9.png)
-
-Icon might change depending on the unit type (eg. Gas).
-
-### Text
-Virtual Text devices are supported and currently show up as a simple text box.
-
-### Weather (Temp/Humidity/Baro)
-![weather](https://cloud.githubusercontent.com/assets/1903597/21553236/94acbbf4-ce07-11e6-9b05-058c7365c22e.png)
-
-Temp, Temp + Humidity and Temp + Humidity + Baro device type are all supported.
-
-### Wind
-![wind](https://cloud.githubusercontent.com/assets/1903597/22501170/e2249062-e867-11e6-8c02-68e66412a7c3.png)
-
-Bearing is indicated by the angle of the arrow.
+Type | Comment | Screenshot
+---- | ------- | ----------
+Alert |  | ![alert](https://cloud.githubusercontent.com/assets/1903597/22441076/282ce22c-e736-11e6-8d5d-073ddf319289.png)
+Contact |  | ![closed](https://cloud.githubusercontent.com/assets/11230573/22409277/af1bd41e-e687-11e6-864a-875974144bb1.png) ![open](https://cloud.githubusercontent.com/assets/11230573/22409279/b1578ac0-e687-11e6-994a-156418f08fd0.png)
+Energy | P1 smart meter is supported (displays PROD and CONS only). | ![energy](https://cloud.githubusercontent.com/assets/11230573/22352289/ca108422-e41b-11e6-8ab1-41d838cc2639.png)
+Gas |  | ![gas](https://cloud.githubusercontent.com/assets/1903597/22573994/481db07a-e9ac-11e6-9af3-8427a52a46a2.png)
+Percent | The doughnut chart is dynamic and reflects the value. | ![percent](https://cloud.githubusercontent.com/assets/11230573/22352023/ba3b35fc-e41a-11e6-975c-edbc379bdf60.png)
+Rain gauge |  | ![rain gauge](https://cloud.githubusercontent.com/assets/11230573/22572929/ce05b0ee-e9a6-11e6-8d0c-578bc8b15aa2.png) ![rain gauge 2](https://cloud.githubusercontent.com/assets/11230573/22572932/d096e742-e9a6-11e6-88e7-a247a626b12e.png)
+RFXMeter | Icon might change depending on the unit type (eg. Gas). | ![meter](https://cloud.githubusercontent.com/assets/1903597/22620105/688b19de-eb04-11e6-83df-969ffff616d9.png)
+Text | Virtual Text devices are supported and currently show up as a simple text box. | 
+Weather (Temp/Humidity/Baro) | 
+Temp, Temp + Humidity and Temp + Humidity + Baro device type are all supported. | ![weather](https://cloud.githubusercontent.com/assets/1903597/21553236/94acbbf4-ce07-11e6-9b05-058c7365c22e.png)
+Wind | Bearing is indicated by the orientation of the arrow icon. | ![wind](https://cloud.githubusercontent.com/assets/1903597/22501170/e2249062-e867-11e6-8c02-68e66412a7c3.png)
