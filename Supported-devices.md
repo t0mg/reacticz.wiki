@@ -28,7 +28,7 @@ Contact |  | ![closed](https://cloud.githubusercontent.com/assets/11230573/22409
 Energy | P1 smart meter is supported (displays PROD and CONS only). | ![energy](https://cloud.githubusercontent.com/assets/11230573/22352289/ca108422-e41b-11e6-8ab1-41d838cc2639.png)
 Gas |  | ![gas](https://cloud.githubusercontent.com/assets/1903597/22573994/481db07a-e9ac-11e6-9af3-8427a52a46a2.png)
 Percent | The doughnut chart is dynamic and reflects the value. | ![percent](https://cloud.githubusercontent.com/assets/11230573/22352023/ba3b35fc-e41a-11e6-975c-edbc379bdf60.png)
-Rain gauge |  | ![rain gauge](https://cloud.githubusercontent.com/assets/11230573/22572929/ce05b0ee-e9a6-11e6-8d0c-578bc8b15aa2.png) ![rain gauge 2](https://cloud.githubusercontent.com/assets/11230573/22572932/d096e742-e9a6-11e6-88e7-a247a626b12e.png)
+Rain gauge |  | ![rain_gauge](https://cloud.githubusercontent.com/assets/11230573/22843799/6bda1870-efdb-11e6-9fe2-79bbe7197935.png)
 RFXMeter | Icon might change depending on the unit type (eg. Gas). | ![meter](https://cloud.githubusercontent.com/assets/1903597/22620105/688b19de-eb04-11e6-83df-969ffff616d9.png)
 Text | Virtual Text devices are supported and currently show up as a simple text box. | 
 Weather (Temp/Humidity/Baro) | Temp, Temp + Humidity and Temp + Humidity + Baro device type are all supported. | ![weather](https://cloud.githubusercontent.com/assets/1903597/21553236/94acbbf4-ce07-11e6-9b05-058c7365c22e.png)
