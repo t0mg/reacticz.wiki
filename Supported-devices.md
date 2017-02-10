@@ -27,6 +27,7 @@ Alert |  | ![alert](https://cloud.githubusercontent.com/assets/1903597/22441076/
 Contact |  | ![closed](https://cloud.githubusercontent.com/assets/11230573/22409277/af1bd41e-e687-11e6-864a-875974144bb1.png) ![open](https://cloud.githubusercontent.com/assets/11230573/22409279/b1578ac0-e687-11e6-994a-156418f08fd0.png)
 Energy | P1 smart meter is supported (displays PROD and CONS only). | ![energy](https://cloud.githubusercontent.com/assets/11230573/22352289/ca108422-e41b-11e6-8ab1-41d838cc2639.png)
 Gas |  | ![gas](https://cloud.githubusercontent.com/assets/1903597/22573994/481db07a-e9ac-11e6-9af3-8427a52a46a2.png)
+Lux sensor |  | ![lux](https://cloud.githubusercontent.com/assets/11230573/22843842/a50efa70-efdb-11e6-93b3-c2076c08423a.png)
 Percent | The doughnut chart is dynamic and reflects the value. | ![percent](https://cloud.githubusercontent.com/assets/11230573/22352023/ba3b35fc-e41a-11e6-975c-edbc379bdf60.png)
 Rain gauge |  | ![rain_gauge](https://cloud.githubusercontent.com/assets/11230573/22843799/6bda1870-efdb-11e6-9fe2-79bbe7197935.png)
 RFXMeter | Icon might change depending on the unit type (eg. Gas). | ![meter](https://cloud.githubusercontent.com/assets/1903597/22620105/688b19de-eb04-11e6-83df-969ffff616d9.png)
