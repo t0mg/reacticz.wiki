@@ -11,6 +11,7 @@ Dimmer | Hue lights and other dimmer-type devices are supported. | ![dimmer](htt
 Group | Behaves like an On/Off switch, with an extra 'mixed' state when the controlled devices are not all on or off. | ![group](https://cloud.githubusercontent.com/assets/1903597/21552972/93fd8c6c-ce05-11e6-845d-2b53c8f54f02.gif)
 MediaPlayer | Simple On/Off switch only at the moment. Supports Sonos and Squeezebox devices. | ![mediaplayer](https://cloud.githubusercontent.com/assets/11230573/22400757/2a8bc4b2-e5be-11e6-9546-7580fef4257a.png)
 On/Off Switch |  | ![switch](https://cloud.githubusercontent.com/assets/1903597/21552964/8e6b1710-ce05-11e6-8ed0-cc42b2665cca.gif)
+Push On/Off | Looks like the On/Off switch above, but behaves as a push button. |
 RGBW | Uses the system's native color picker, experience is not great on iOS at the moment for that reason. | ![rgbw](https://cloud.githubusercontent.com/assets/1903597/21552958/8699516e-ce05-11e6-8659-10839f1f6e8e.gif)
 Selector | Both buttons and select-type layouts are supported. The 'hide off' option from Domoticz is also respected. | ![selector1](https://cloud.githubusercontent.com/assets/1903597/22441172/a3da989c-e736-11e6-9a02-ce02a8c92c4c.png) ![selector2](https://cloud.githubusercontent.com/assets/1903597/22441175/a6527806-e736-11e6-9097-149a2ffccef0.png)
 Scene | Stateless, acts like a push button. Clicking on it triggers the scene. | ![scene](https://cloud.githubusercontent.com/assets/1903597/21553174/3c9381fa-ce07-11e6-8c7b-e1a80b1073fe.png)
