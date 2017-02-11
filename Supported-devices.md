@@ -6,8 +6,7 @@ This section lists the interactive widgets that Reacticz can display.
 
 Type | Comment | Screenshot
 ---- | ------- | ----------
-Blind |  | ![blinds](https://cloud.githubusercontent.com/assets/1903597/22441167/a04e2c20-e736-11e6-9109-99ce9efd1428.png)
-Blind inverted | Same look as above. |  
+Blinds | Supports Blinds, Blinds Inverted, Venetian Blinds (EU/US) | ![blinds](https://cloud.githubusercontent.com/assets/1903597/22441167/a04e2c20-e736-11e6-9109-99ce9efd1428.png)
 Dimmer | Hue lights and other dimmer-type devices are supported. | ![dimmer](https://cloud.githubusercontent.com/assets/1903597/21552962/8a9941d4-ce05-11e6-92d5-65ca7f9d1df1.gif)
 Group | Behaves like an On/Off switch, with an extra 'mixed' state when the controlled devices are not all on or off. | ![group](https://cloud.githubusercontent.com/assets/1903597/21552972/93fd8c6c-ce05-11e6-845d-2b53c8f54f02.gif)
 MediaPlayer | Simple On/Off switch only at the moment. Supports Sonos and Squeezebox devices. | ![mediaplayer](https://cloud.githubusercontent.com/assets/11230573/22400757/2a8bc4b2-e5be-11e6-9546-7580fef4257a.png)
