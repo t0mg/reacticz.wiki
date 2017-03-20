@@ -16,4 +16,4 @@ Server settings are shared between all dashboards, but the device selection and 
 
 **Note for iOS users**: on Android, adding an alternative dashboard to your home screen will work as expected. However on iOS, this operation creates a sandboxed version of the page every time, meaning that a new blank Reacticz dasboard will be created every time. You can use the URL-based config sharing options from the About page to copy your settings to the new sandboxed app.
 
-**Note if you were using the experimental multi-dashboard of 0.1.9:** The data model as changed in 0.1.10 but it should migrate automatically when you upgrade. Note that the original ids of your dashboards might change in the process (eg the first dashboard was ?1 and is now ?0).
+**Note if you were using the experimental multi-dashboard of 0.1.9:** The data model has changed in 0.1.10 but it should migrate automatically when you upgrade. Note that the original ids of your dashboards might change in the process (eg the first dashboard was ?1 and is now ?0).
