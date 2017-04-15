@@ -1,3 +1,3 @@
-Reacticz has moved to domoticz project on github, and so did this Wiki !
+Hi there. Reacticz has moved to the Domoticz project on GitHub, and so did this Wiki!
 
-[Whatev's. Take me to the Wiki !](https://github.com/domoticz/Reacticz/wiki)
+[Whatev's. Take me there!](https://github.com/domoticz/Reacticz/wiki)
