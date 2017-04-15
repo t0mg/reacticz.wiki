@@ -1,5 +1,0 @@
-* [[Home|Home]]
-* [[Supported devices|Supported-devices]]
-  * [[Controls|Supported-devices#controls]]
-  * [[Sensors & virtual devices|Supported-devices#sensors--virtual-devices]]
-* [[Tips & tricks|Tips-&-tricks]]
